@@ -1,0 +1,13 @@
+{
+  "name": "indusflow",
+  "private": true,
+  "description": "IndusFlow CMMS - maintenance and operations management (frontend + backend)",
+  "scripts": {
+    "dev": "npx -y concurrently -n backend,frontend -c blue,green \"npm --prefix spa-el-fath-backend run dev\" \"npm --prefix spa-el-fath-frontend run dev\"",
+    "dev:backend": "npm --prefix spa-el-fath-backend run dev",
+    "dev:frontend": "npm --prefix spa-el-fath-frontend run dev",
+    "install:all": "npm --prefix spa-el-fath-backend install && npm --prefix spa-el-fath-frontend install",
+    "build:frontend": "npm --prefix spa-el-fath-frontend run build",
+    "check:backend": "npm --prefix spa-el-fath-backend run check"
+  }
+}

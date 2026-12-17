@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+spa-el-fath-frontend/dist/
+spa-el-fath-backend/exports/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Local runtime data
+spa-el-fath-backend/storage/
+spa-el-fath-backend/backup/
+
+# Database dumps / backups (never commit)
+/*.sql
+*.dump.sql
+*.backup.sql
+*_backup*.sql
+*SQLSchemaAndData*.sql
+
+# Logs / temp
+*.log
+npm-start-out.txt
+out.txt
+test-output*.txt
+_schema_sections.txt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
